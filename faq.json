@@ -1,0 +1,1157 @@
+[
+    {
+        "category": "Account Notifications",
+        "question": "Can I customize my alerts?",
+        "answer": "Yes, you can choose which events trigger notifications."
+    },
+    {
+        "category": "Account Notifications",
+        "question": "Can I receive email notifications?",
+        "answer": "Yes, you can choose email alerts in your preferences."
+    },
+    {
+        "category": "Account Notifications",
+        "question": "Can I receive SMS alerts?",
+        "answer": "Yes, if the service is available for your account."
+    },
+    {
+        "category": "Account Notifications",
+        "question": "How do I enable transaction alerts?",
+        "answer": "Enable notifications in online or mobile banking settings."
+    },
+    {
+        "category": "Account Notifications",
+        "question": "Why didn't I receive an alert?",
+        "answer": "Verify your notification settings and contact details."
+    },
+    {
+        "category": "Account Notifications",
+        "question": "Will I be notified of suspicious activity?",
+        "answer": "Yes, security alerts are sent when unusual activity is detected."
+    },
+    {
+        "category": "ATM Services",
+        "question": "Are ATM withdrawals free?",
+        "answer": "Fees depend on the ATM network and account type."
+    },
+    {
+        "category": "ATM Services",
+        "question": "Can I change my ATM withdrawal limit?",
+        "answer": "Eligible customers may request a limit change through the bank."
+    },
+    {
+        "category": "ATM Services",
+        "question": "Can I deposit cash at an ATM?",
+        "answer": "Cash deposits are available at selected ATMs."
+    },
+    {
+        "category": "ATM Services",
+        "question": "Can I withdraw cash abroad?",
+        "answer": "Yes, if your card supports international ATM withdrawals."
+    },
+    {
+        "category": "ATM Services",
+        "question": "How can I find the nearest ATM?",
+        "answer": "Use the ATM locator available on the bank's website or mobile app."
+    },
+    {
+        "category": "ATM Services",
+        "question": "What is my daily ATM withdrawal limit?",
+        "answer": "The limit depends on your account and card type."
+    },
+    {
+        "category": "ATM Services",
+        "question": "What should I do if an ATM keeps my card?",
+        "answer": "Contact the bank immediately to block the card and request assistance."
+    },
+    {
+        "category": "ATM Services",
+        "question": "Why didn't the ATM dispense cash?",
+        "answer": "If your account was debited, report the incident so it can be investigated."
+    },
+    {
+        "category": "Business Banking",
+        "question": "Can I assign account access to employees?",
+        "answer": "Yes, authorized users can be added with defined permissions."
+    },
+    {
+        "category": "Business Banking",
+        "question": "Can I manage multiple business accounts online?",
+        "answer": "Yes, multiple accounts can be managed through business online banking."
+    },
+    {
+        "category": "Business Banking",
+        "question": "Can my business accept online payments?",
+        "answer": "Yes, merchant payment solutions are available."
+    },
+    {
+        "category": "Business Banking",
+        "question": "Do you offer business loans?",
+        "answer": "Yes, eligible businesses can apply for financing solutions."
+    },
+    {
+        "category": "Business Banking",
+        "question": "Do you offer international business payments?",
+        "answer": "Yes, international payment services are available."
+    },
+    {
+        "category": "Business Banking",
+        "question": "Do you provide payroll services?",
+        "answer": "Yes, payroll solutions are available for eligible businesses."
+    },
+    {
+        "category": "Business Banking",
+        "question": "How do I apply for a business credit card?",
+        "answer": "Submit an application with the required business information."
+    },
+    {
+        "category": "Business Banking",
+        "question": "How do I open a business account?",
+        "answer": "Provide your business registration documents and complete the application process."
+    },
+    {
+        "category": "Business Banking",
+        "question": "What documents are required for a business account?",
+        "answer": "Business registration and identity documents are generally required."
+    },
+    {
+        "category": "Business Banking",
+        "question": "What services are available for businesses?",
+        "answer": "Business banking includes payments, payroll, lending, and cash management."
+    },
+    {
+        "category": "Complaints",
+        "question": "Can I escalate an unresolved complaint?",
+        "answer": "Yes, unresolved complaints may be escalated according to the bank's policy."
+    },
+    {
+        "category": "Complaints",
+        "question": "How do I submit a complaint?",
+        "answer": "You can submit a complaint online, by phone, or at a branch."
+    },
+    {
+        "category": "Complaints",
+        "question": "How long does it take to resolve a complaint?",
+        "answer": "Resolution times depend on the complexity of the case."
+    },
+    {
+        "category": "Complaints",
+        "question": "Is there a complaint reference number?",
+        "answer": "Yes, a reference number is provided after submission."
+    },
+    {
+        "category": "Complaints",
+        "question": "Where can I check the status of my complaint?",
+        "answer": "You can track its status through customer support or online banking."
+    },
+    {
+        "category": "Complaints",
+        "question": "Will I receive updates about my complaint?",
+        "answer": "Yes, the bank will keep you informed throughout the process."
+    },
+    {
+        "category": "Credit Cards",
+        "question": "Can I increase my limit?",
+        "answer": "You can request a review."
+    },
+    {
+        "category": "Credit Cards",
+        "question": "Can I repay early?",
+        "answer": "Yes."
+    },
+    {
+        "category": "Credit Cards",
+        "question": "Can I use it internationally?",
+        "answer": "Yes."
+    },
+    {
+        "category": "Credit Cards",
+        "question": "Does it include travel insurance?",
+        "answer": "Some premium cards do."
+    },
+    {
+        "category": "Credit Cards",
+        "question": "How do I apply?",
+        "answer": "Submit an application."
+    },
+    {
+        "category": "Credit Cards",
+        "question": "How do I cancel my card?",
+        "answer": "Pay outstanding balance then request cancellation."
+    },
+    {
+        "category": "Credit Cards",
+        "question": "How do I dispute a transaction?",
+        "answer": "Submit a dispute request."
+    },
+    {
+        "category": "Credit Cards",
+        "question": "How do I view statements?",
+        "answer": "Through online banking."
+    },
+    {
+        "category": "Credit Cards",
+        "question": "How do reward points work?",
+        "answer": "Eligible purchases earn points."
+    },
+    {
+        "category": "Credit Cards",
+        "question": "How is my limit decided?",
+        "answer": "Based on financial assessment."
+    },
+    {
+        "category": "Credit Cards",
+        "question": "What if I miss a payment?",
+        "answer": "Late fees may apply."
+    },
+    {
+        "category": "Credit Cards",
+        "question": "What is a credit card?",
+        "answer": "A payment card with a credit limit."
+    },
+    {
+        "category": "Credit Cards",
+        "question": "What is the minimum payment?",
+        "answer": "The minimum amount due."
+    },
+    {
+        "category": "Current Accounts",
+        "question": "Are deposits protected?",
+        "answer": "Eligible deposits may be insured."
+    },
+    {
+        "category": "Current Accounts",
+        "question": "Can a non-resident open an account?",
+        "answer": "It depends on local regulations."
+    },
+    {
+        "category": "Current Accounts",
+        "question": "Can I convert my account into a joint account?",
+        "answer": "Yes, if all applicants qualify."
+    },
+    {
+        "category": "Current Accounts",
+        "question": "Can I have multiple current accounts?",
+        "answer": "Yes, if eligible."
+    },
+    {
+        "category": "Current Accounts",
+        "question": "Can I hold foreign currency?",
+        "answer": "Some account types support it."
+    },
+    {
+        "category": "Current Accounts",
+        "question": "Can I open a current account online?",
+        "answer": "Yes, after identity verification."
+    },
+    {
+        "category": "Current Accounts",
+        "question": "Can I receive my salary in this account?",
+        "answer": "Yes."
+    },
+    {
+        "category": "Current Accounts",
+        "question": "Can I reopen a closed account?",
+        "answer": "Normally a new account is required."
+    },
+    {
+        "category": "Current Accounts",
+        "question": "How do I close my account?",
+        "answer": "Submit a closure request."
+    },
+    {
+        "category": "Current Accounts",
+        "question": "How do I get account statements?",
+        "answer": "Download them online or request them."
+    },
+    {
+        "category": "Current Accounts",
+        "question": "How do I update my personal details?",
+        "answer": "Use online banking or visit a branch."
+    },
+    {
+        "category": "Current Accounts",
+        "question": "How long does account opening take?",
+        "answer": "Usually one to several business days."
+    },
+    {
+        "category": "Current Accounts",
+        "question": "Is there a minimum age to open an account?",
+        "answer": "Minors usually need a guardian."
+    },
+    {
+        "category": "Current Accounts",
+        "question": "What documents are required to open a current account?",
+        "answer": "A valid ID and proof of address are usually required."
+    },
+    {
+        "category": "Current Accounts",
+        "question": "What is an inactive account?",
+        "answer": "An account with no activity for an extended period."
+    },
+    {
+        "category": "Customer Service",
+        "question": "Can I request a callback?",
+        "answer": "Yes, callback requests are available through customer support."
+    },
+    {
+        "category": "Customer Service",
+        "question": "How can I contact customer support?",
+        "answer": "Support is available by phone, email, live chat, or at a branch."
+    },
+    {
+        "category": "Customer Service",
+        "question": "How do I book an appointment with a branch advisor?",
+        "answer": "Appointments can be scheduled online or by phone."
+    },
+    {
+        "category": "Customer Service",
+        "question": "How do I update my communication preferences?",
+        "answer": "Manage them in your profile settings."
+    },
+    {
+        "category": "Customer Service",
+        "question": "What are customer service hours?",
+        "answer": "Support hours vary depending on the service channel."
+    },
+    {
+        "category": "Customer Service",
+        "question": "Where can I find the nearest branch?",
+        "answer": "Use the branch locator on the bank's website or mobile app."
+    },
+    {
+        "category": "Debit Cards",
+        "question": "Can I add it to a mobile wallet?",
+        "answer": "Yes, if supported."
+    },
+    {
+        "category": "Debit Cards",
+        "question": "Can I freeze my card?",
+        "answer": "Yes, in the mobile app."
+    },
+    {
+        "category": "Debit Cards",
+        "question": "Can I use it abroad?",
+        "answer": "Yes, if enabled."
+    },
+    {
+        "category": "Debit Cards",
+        "question": "Does it support contactless payments?",
+        "answer": "Yes, if enabled."
+    },
+    {
+        "category": "Debit Cards",
+        "question": "How do I activate my debit card?",
+        "answer": "Via app, ATM, or support."
+    },
+    {
+        "category": "Debit Cards",
+        "question": "How do I change my PIN?",
+        "answer": "At supported ATMs."
+    },
+    {
+        "category": "Debit Cards",
+        "question": "How do I replace an expired card?",
+        "answer": "A new card is usually issued."
+    },
+    {
+        "category": "Debit Cards",
+        "question": "How do I report fraud?",
+        "answer": "Contact the bank immediately."
+    },
+    {
+        "category": "Debit Cards",
+        "question": "What if an ATM keeps my card?",
+        "answer": "Contact the bank."
+    },
+    {
+        "category": "Debit Cards",
+        "question": "What if I lose my debit card?",
+        "answer": "Block it immediately."
+    },
+    {
+        "category": "Debit Cards",
+        "question": "What is the ATM withdrawal limit?",
+        "answer": "It depends on your account."
+    },
+    {
+        "category": "Debit Cards",
+        "question": "Why was my card declined?",
+        "answer": "Security or balance issues."
+    },
+    {
+        "category": "Digital Wallets",
+        "question": "Can I remove my card from a wallet?",
+        "answer": "Yes, you can remove it at any time from the wallet settings."
+    },
+    {
+        "category": "Digital Wallets",
+        "question": "Can I use a digital wallet overseas?",
+        "answer": "Yes, where supported merchants accept it."
+    },
+    {
+        "category": "Digital Wallets",
+        "question": "How do I add my card to a digital wallet?",
+        "answer": "Open your wallet app, add your card, and complete the verification process."
+    },
+    {
+        "category": "Digital Wallets",
+        "question": "Is it safe to pay with a digital wallet?",
+        "answer": "Yes, transactions use encryption and tokenization."
+    },
+    {
+        "category": "Digital Wallets",
+        "question": "Which digital wallets are supported?",
+        "answer": "Support depends on your device and region."
+    },
+    {
+        "category": "Digital Wallets",
+        "question": "Why was my wallet payment declined?",
+        "answer": "Check your internet connection, card status, and spending limits."
+    },
+    {
+        "category": "Direct Debits",
+        "question": "Can I block future direct debits from a company?",
+        "answer": "Yes, depending on local regulations and bank policy."
+    },
+    {
+        "category": "Direct Debits",
+        "question": "Can I dispute a direct debit?",
+        "answer": "Yes, unauthorized debits can be disputed."
+    },
+    {
+        "category": "Direct Debits",
+        "question": "How do I cancel a direct debit?",
+        "answer": "You can cancel it through online banking or by contacting the bank."
+    },
+    {
+        "category": "Direct Debits",
+        "question": "How do I view active direct debits?",
+        "answer": "They are listed in your account payment settings."
+    },
+    {
+        "category": "Direct Debits",
+        "question": "What is a direct debit?",
+        "answer": "It allows a company to collect authorized payments from your account."
+    },
+    {
+        "category": "Direct Debits",
+        "question": "Why was my direct debit returned?",
+        "answer": "It may have failed because of insufficient funds or account restrictions."
+    },
+    {
+        "category": "Fees & Charges",
+        "question": "Are ATM fees charged abroad?",
+        "answer": "Charges depend on the ATM operator and your account."
+    },
+    {
+        "category": "Fees & Charges",
+        "question": "Are there monthly account fees?",
+        "answer": "Fees depend on your account type."
+    },
+    {
+        "category": "Fees & Charges",
+        "question": "Can fees be refunded?",
+        "answer": "Fee refunds are reviewed on a case-by-case basis."
+    },
+    {
+        "category": "Fees & Charges",
+        "question": "Do international transfers have additional charges?",
+        "answer": "Yes, fees vary by destination and transfer method."
+    },
+    {
+        "category": "Fees & Charges",
+        "question": "How will I know if fees change?",
+        "answer": "The bank will notify customers in accordance with regulations."
+    },
+    {
+        "category": "Fees & Charges",
+        "question": "Is there a fee for replacing a lost card?",
+        "answer": "Replacement fees depend on the card type."
+    },
+    {
+        "category": "Fees & Charges",
+        "question": "What happens if my account is overdrawn?",
+        "answer": "Overdraft fees may apply."
+    },
+    {
+        "category": "Fees & Charges",
+        "question": "Where can I find the fee schedule?",
+        "answer": "The latest fee schedule is available on the bank's website."
+    },
+    {
+        "category": "Foreign Exchange",
+        "question": "Are foreign exchange services available online?",
+        "answer": "Yes, depending on the service offered."
+    },
+    {
+        "category": "Foreign Exchange",
+        "question": "Can I exchange foreign currency at the bank?",
+        "answer": "Yes, supported currencies can be exchanged."
+    },
+    {
+        "category": "Foreign Exchange",
+        "question": "Can I hold multiple currencies?",
+        "answer": "Some account types support multiple currencies."
+    },
+    {
+        "category": "Foreign Exchange",
+        "question": "How are exchange rates determined?",
+        "answer": "Rates are based on market conditions and bank pricing."
+    },
+    {
+        "category": "Foreign Exchange",
+        "question": "Is there a fee for currency exchange?",
+        "answer": "Fees and margins depend on the transaction."
+    },
+    {
+        "category": "Home Loans",
+        "question": "Can I make extra mortgage payments?",
+        "answer": "Yes, subject to your mortgage agreement."
+    },
+    {
+        "category": "Home Loans",
+        "question": "Can I transfer my mortgage to another property?",
+        "answer": "Portability depends on the mortgage product."
+    },
+    {
+        "category": "Home Loans",
+        "question": "Do I need property insurance?",
+        "answer": "Property insurance is often required before loan completion."
+    },
+    {
+        "category": "Home Loans",
+        "question": "How do I apply for a home loan?",
+        "answer": "Submit a mortgage application with the required property and financial documents."
+    },
+    {
+        "category": "Home Loans",
+        "question": "How is my borrowing limit calculated?",
+        "answer": "It is based on affordability, income, and lending policies."
+    },
+    {
+        "category": "Home Loans",
+        "question": "What is a fixed-rate mortgage?",
+        "answer": "A fixed-rate mortgage keeps the same interest rate for a defined period."
+    },
+    {
+        "category": "Home Loans",
+        "question": "What is a variable-rate mortgage?",
+        "answer": "The interest rate may change according to market conditions."
+    },
+    {
+        "category": "Home Loans",
+        "question": "What is the maximum mortgage term?",
+        "answer": "The available term depends on the product and your eligibility."
+    },
+    {
+        "category": "Insurance",
+        "question": "Can I cancel my insurance policy?",
+        "answer": "Cancellation depends on the policy terms."
+    },
+    {
+        "category": "Insurance",
+        "question": "Can I insure my credit card purchases?",
+        "answer": "Eligible cards may include purchase protection."
+    },
+    {
+        "category": "Insurance",
+        "question": "Does the bank offer travel insurance?",
+        "answer": "Some banking products include travel insurance benefits."
+    },
+    {
+        "category": "Insurance",
+        "question": "How do I make an insurance claim?",
+        "answer": "Contact the insurer and provide the required documents."
+    },
+    {
+        "category": "Insurance",
+        "question": "How do I obtain proof of insurance?",
+        "answer": "You can request insurance documents from the provider."
+    },
+    {
+        "category": "Insurance",
+        "question": "What insurance products are available?",
+        "answer": "Products may include travel, life, home, and payment protection insurance."
+    },
+    {
+        "category": "Investments",
+        "question": "Can I invest online?",
+        "answer": "Yes, eligible products are available digitally."
+    },
+    {
+        "category": "Investments",
+        "question": "Can I redeem my investment early?",
+        "answer": "Some investments allow early redemption with conditions."
+    },
+    {
+        "category": "Investments",
+        "question": "Do you offer retirement investment plans?",
+        "answer": "Yes, depending on your location."
+    },
+    {
+        "category": "Investments",
+        "question": "How are investment returns taxed?",
+        "answer": "Tax treatment depends on local regulations."
+    },
+    {
+        "category": "Investments",
+        "question": "How can I monitor my portfolio?",
+        "answer": "Portfolio information is available online."
+    },
+    {
+        "category": "Investments",
+        "question": "How do I start investing?",
+        "answer": "Speak with an advisor or use the bank's investment platform."
+    },
+    {
+        "category": "Investments",
+        "question": "What investment products do you offer?",
+        "answer": "Available products may include mutual funds, bonds, and fixed deposits."
+    },
+    {
+        "category": "Investments",
+        "question": "What is investment risk?",
+        "answer": "Investment values can rise or fall depending on market conditions."
+    },
+    {
+        "category": "KYC & Compliance",
+        "question": "Can my account be restricted if documents are missing?",
+        "answer": "Yes, some services may be limited until verification is completed."
+    },
+    {
+        "category": "KYC & Compliance",
+        "question": "How can I submit KYC documents online?",
+        "answer": "Upload them securely through online or mobile banking."
+    },
+    {
+        "category": "KYC & Compliance",
+        "question": "How long does identity verification take?",
+        "answer": "Processing time depends on the submitted documents."
+    },
+    {
+        "category": "KYC & Compliance",
+        "question": "What documents are accepted for identity verification?",
+        "answer": "A government-issued ID and proof of address are commonly accepted."
+    },
+    {
+        "category": "KYC & Compliance",
+        "question": "What is AML?",
+        "answer": "AML stands for Anti-Money Laundering, a framework to prevent financial crime."
+    },
+    {
+        "category": "KYC & Compliance",
+        "question": "What is KYC?",
+        "answer": "Know Your Customer (KYC) is the process of verifying customer identity."
+    },
+    {
+        "category": "KYC & Compliance",
+        "question": "Why do I need to verify my identity?",
+        "answer": "Banks must verify customer identity to comply with financial regulations."
+    },
+    {
+        "category": "KYC & Compliance",
+        "question": "Why was I asked to update my personal information?",
+        "answer": "Banks periodically review customer information to maintain accurate records."
+    },
+    {
+        "category": "Mobile Banking",
+        "question": "Can I deposit checks with the app?",
+        "answer": "If available, use the mobile check deposit feature."
+    },
+    {
+        "category": "Mobile Banking",
+        "question": "Can I manage cards in the app?",
+        "answer": "Yes, including freezing and activation."
+    },
+    {
+        "category": "Mobile Banking",
+        "question": "Can I use fingerprint login?",
+        "answer": "Yes, on supported devices."
+    },
+    {
+        "category": "Mobile Banking",
+        "question": "Can I use the app overseas?",
+        "answer": "Yes, with internet access."
+    },
+    {
+        "category": "Mobile Banking",
+        "question": "Does the app support Face ID?",
+        "answer": "Yes, if your device supports it."
+    },
+    {
+        "category": "Mobile Banking",
+        "question": "How do I install the mobile banking app?",
+        "answer": "Download it from the official app store."
+    },
+    {
+        "category": "Mobile Banking",
+        "question": "How do I receive push notifications?",
+        "answer": "Enable notifications in the app settings."
+    },
+    {
+        "category": "Mobile Banking",
+        "question": "How do I update the app?",
+        "answer": "Install updates from your device's app store."
+    },
+    {
+        "category": "Mobile Banking",
+        "question": "Is the app free?",
+        "answer": "Yes, downloading the app is free."
+    },
+    {
+        "category": "Mobile Banking",
+        "question": "Why is the app crashing?",
+        "answer": "Update the app or restart your device."
+    },
+    {
+        "category": "Online Banking",
+        "question": "Can I access online banking abroad?",
+        "answer": "Yes, provided you can complete security verification."
+    },
+    {
+        "category": "Online Banking",
+        "question": "Can I change my username?",
+        "answer": "Depending on the bank, you may request a username change."
+    },
+    {
+        "category": "Online Banking",
+        "question": "Can I download account statements?",
+        "answer": "Yes, statements are available in PDF format."
+    },
+    {
+        "category": "Online Banking",
+        "question": "Can I manage multiple accounts?",
+        "answer": "Yes, linked accounts can be managed together."
+    },
+    {
+        "category": "Online Banking",
+        "question": "Can I schedule future payments?",
+        "answer": "Yes, scheduled payments are supported."
+    },
+    {
+        "category": "Online Banking",
+        "question": "How do I change my password?",
+        "answer": "Use the security settings after logging in."
+    },
+    {
+        "category": "Online Banking",
+        "question": "How do I enable login notifications?",
+        "answer": "Enable security alerts in your settings."
+    },
+    {
+        "category": "Online Banking",
+        "question": "How do I log out securely?",
+        "answer": "Use the Sign Out button and close your browser."
+    },
+    {
+        "category": "Online Banking",
+        "question": "How do I register for online banking?",
+        "answer": "Complete the online registration process and verify your identity."
+    },
+    {
+        "category": "Online Banking",
+        "question": "How do I update my email address?",
+        "answer": "Update it in your profile settings or visit a branch."
+    },
+    {
+        "category": "Online Banking",
+        "question": "How do I view transaction history?",
+        "answer": "Open your account details and select transaction history."
+    },
+    {
+        "category": "Online Banking",
+        "question": "I forgot my online banking password. What should I do?",
+        "answer": "Use the 'Forgot Password' option to reset it securely."
+    },
+    {
+        "category": "Online Banking",
+        "question": "Is online banking available 24/7?",
+        "answer": "Yes, except during planned maintenance."
+    },
+    {
+        "category": "Online Banking",
+        "question": "What browsers are supported?",
+        "answer": "Use an up-to-date modern browser."
+    },
+    {
+        "category": "Online Banking",
+        "question": "Why is my online banking account locked?",
+        "answer": "Too many failed login attempts may temporarily lock your account."
+    },
+    {
+        "category": "Payments",
+        "question": "Can I increase my payment limit?",
+        "answer": "You may request a temporary or permanent increase."
+    },
+    {
+        "category": "Payments",
+        "question": "Can I pay internationally with my card?",
+        "answer": "Yes, where the card network is accepted."
+    },
+    {
+        "category": "Payments",
+        "question": "Can I pay with my phone?",
+        "answer": "Yes, through supported mobile wallets."
+    },
+    {
+        "category": "Payments",
+        "question": "Can I view my payment history?",
+        "answer": "Yes, in your account activity."
+    },
+    {
+        "category": "Payments",
+        "question": "How do I confirm an online payment?",
+        "answer": "Complete the required authentication step."
+    },
+    {
+        "category": "Payments",
+        "question": "How do I pay utility bills online?",
+        "answer": "Use the bill payment section in online banking."
+    },
+    {
+        "category": "Payments",
+        "question": "How do I stop a recurring payment?",
+        "answer": "Cancel it through the merchant or your bank if applicable."
+    },
+    {
+        "category": "Payments",
+        "question": "What is a contactless payment?",
+        "answer": "It allows you to pay by tapping your card or device."
+    },
+    {
+        "category": "Payments",
+        "question": "What should I do if a payment is duplicated?",
+        "answer": "Contact customer support for assistance."
+    },
+    {
+        "category": "Payments",
+        "question": "Why was my payment declined?",
+        "answer": "It may be due to limits, security checks, or insufficient funds."
+    },
+    {
+        "category": "Personal Loans",
+        "question": "Are there any loan processing fees?",
+        "answer": "Fees depend on the loan product."
+    },
+    {
+        "category": "Personal Loans",
+        "question": "Can I apply online for a personal loan?",
+        "answer": "Yes, eligible customers can apply online."
+    },
+    {
+        "category": "Personal Loans",
+        "question": "Can I refinance my personal loan?",
+        "answer": "Refinancing options depend on eligibility."
+    },
+    {
+        "category": "Personal Loans",
+        "question": "Can I repay my loan early?",
+        "answer": "Yes, early repayment may be available depending on your agreement."
+    },
+    {
+        "category": "Personal Loans",
+        "question": "Can I track my loan application?",
+        "answer": "Yes, application status is available online."
+    },
+    {
+        "category": "Personal Loans",
+        "question": "How do I apply for a personal loan?",
+        "answer": "Complete the loan application and submit the required financial documents."
+    },
+    {
+        "category": "Personal Loans",
+        "question": "How is my loan eligibility assessed?",
+        "answer": "The bank considers income, credit history, and affordability."
+    },
+    {
+        "category": "Personal Loans",
+        "question": "How long does loan approval take?",
+        "answer": "Approval times vary depending on the review process."
+    },
+    {
+        "category": "Personal Loans",
+        "question": "What documents are needed for a personal loan?",
+        "answer": "A valid ID, proof of income, and supporting financial documents are generally required."
+    },
+    {
+        "category": "Personal Loans",
+        "question": "What happens if I miss a loan payment?",
+        "answer": "Late payments may result in fees and affect your credit profile."
+    },
+    {
+        "category": "Rewards Programs",
+        "question": "Are all purchases eligible for rewards?",
+        "answer": "Some transactions may be excluded."
+    },
+    {
+        "category": "Rewards Programs",
+        "question": "Can I transfer my reward points?",
+        "answer": "Some programs allow point transfers."
+    },
+    {
+        "category": "Rewards Programs",
+        "question": "Do reward points expire?",
+        "answer": "Expiry rules depend on the rewards program."
+    },
+    {
+        "category": "Rewards Programs",
+        "question": "How can I redeem my points?",
+        "answer": "Redeem them through the rewards portal."
+    },
+    {
+        "category": "Rewards Programs",
+        "question": "How do I earn reward points?",
+        "answer": "Eligible purchases made with your card earn reward points."
+    },
+    {
+        "category": "Rewards Programs",
+        "question": "Where can I check my points balance?",
+        "answer": "View your balance in online or mobile banking."
+    },
+    {
+        "category": "Savings Accounts",
+        "question": "Are savings insured?",
+        "answer": "Eligible deposits may be protected."
+    },
+    {
+        "category": "Savings Accounts",
+        "question": "Can I automate savings?",
+        "answer": "Yes, recurring transfers are available."
+    },
+    {
+        "category": "Savings Accounts",
+        "question": "Can I link savings to current account?",
+        "answer": "Yes."
+    },
+    {
+        "category": "Savings Accounts",
+        "question": "Can I open multiple savings accounts?",
+        "answer": "Yes."
+    },
+    {
+        "category": "Savings Accounts",
+        "question": "Can I use savings for daily spending?",
+        "answer": "Savings accounts may have transaction limits."
+    },
+    {
+        "category": "Savings Accounts",
+        "question": "Can I withdraw anytime?",
+        "answer": "Depending on account conditions."
+    },
+    {
+        "category": "Savings Accounts",
+        "question": "How is interest calculated?",
+        "answer": "According to product terms."
+    },
+    {
+        "category": "Savings Accounts",
+        "question": "How often is interest paid?",
+        "answer": "Monthly, quarterly, or annually."
+    },
+    {
+        "category": "Savings Accounts",
+        "question": "Is a minimum balance required?",
+        "answer": "Some products require one."
+    },
+    {
+        "category": "Savings Accounts",
+        "question": "What is a savings account?",
+        "answer": "It helps you save while earning interest."
+    },
+    {
+        "category": "Security & Fraud",
+        "question": "Can I receive fraud alerts?",
+        "answer": "Yes, enable security notifications in your banking profile."
+    },
+    {
+        "category": "Security & Fraud",
+        "question": "Can the bank ask for my password by phone?",
+        "answer": "No. The bank will never ask for your password or one-time verification code."
+    },
+    {
+        "category": "Security & Fraud",
+        "question": "How can I protect my online banking account?",
+        "answer": "Use a strong password, enable two-factor authentication, and never share your login credentials."
+    },
+    {
+        "category": "Security & Fraud",
+        "question": "How can I recognize a scam call?",
+        "answer": "Be cautious of callers requesting confidential information or urgent payments."
+    },
+    {
+        "category": "Security & Fraud",
+        "question": "How do I change my security settings?",
+        "answer": "Access the security section of online or mobile banking."
+    },
+    {
+        "category": "Security & Fraud",
+        "question": "How do I lock my card?",
+        "answer": "You can temporarily lock your card using the mobile banking app."
+    },
+    {
+        "category": "Security & Fraud",
+        "question": "How do I report a fraudulent transaction?",
+        "answer": "Contact the bank immediately through the fraud hotline or mobile app to report the transaction and secure your account."
+    },
+    {
+        "category": "Security & Fraud",
+        "question": "What happens after I report fraud?",
+        "answer": "The bank investigates the case and may temporarily restrict account activity for security."
+    },
+    {
+        "category": "Security & Fraud",
+        "question": "What is two-factor authentication?",
+        "answer": "It is an extra security step requiring a second verification method."
+    },
+    {
+        "category": "Security & Fraud",
+        "question": "What should I do if I receive a phishing email?",
+        "answer": "Do not click any links. Delete the email and report it to the bank."
+    },
+    {
+        "category": "Standing Orders",
+        "question": "Can I edit a standing order?",
+        "answer": "Yes, before the next scheduled payment."
+    },
+    {
+        "category": "Standing Orders",
+        "question": "Can I set an end date?",
+        "answer": "Yes, many standing orders support an optional end date."
+    },
+    {
+        "category": "Standing Orders",
+        "question": "How do I cancel a standing order?",
+        "answer": "Cancel it through online banking or customer support."
+    },
+    {
+        "category": "Standing Orders",
+        "question": "How do I create a standing order?",
+        "answer": "Set it up through online banking or at a branch."
+    },
+    {
+        "category": "Standing Orders",
+        "question": "What is a standing order?",
+        "answer": "A standing order is an automatic payment of a fixed amount on a regular schedule."
+    },
+    {
+        "category": "Standing Orders",
+        "question": "Why wasn't my standing order processed?",
+        "answer": "Insufficient funds or account restrictions may prevent processing."
+    },
+    {
+        "category": "Student Loans",
+        "question": "Can I defer repayments while studying?",
+        "answer": "Some products allow deferred repayment."
+    },
+    {
+        "category": "Student Loans",
+        "question": "Can international students apply?",
+        "answer": "Eligibility depends on the bank's policy."
+    },
+    {
+        "category": "Student Loans",
+        "question": "How do I check my student loan balance?",
+        "answer": "You can view it through online banking."
+    },
+    {
+        "category": "Student Loans",
+        "question": "Is a guarantor required?",
+        "answer": "Some applications may require a guarantor."
+    },
+    {
+        "category": "Student Loans",
+        "question": "What expenses can a student loan cover?",
+        "answer": "Eligible expenses may include tuition and educational costs."
+    },
+    {
+        "category": "Student Loans",
+        "question": "When do student loan repayments begin?",
+        "answer": "Repayment terms depend on the loan agreement."
+    },
+    {
+        "category": "Student Loans",
+        "question": "Who can apply for a student loan?",
+        "answer": "Eligible students enrolled in approved educational institutions may apply."
+    },
+    {
+        "category": "Tax Certificates",
+        "question": "Can I obtain certificates for previous years?",
+        "answer": "Yes, subject to record availability."
+    },
+    {
+        "category": "Tax Certificates",
+        "question": "Can I request a printed tax certificate?",
+        "answer": "Yes, printed copies are available on request."
+    },
+    {
+        "category": "Tax Certificates",
+        "question": "How can I download a tax certificate?",
+        "answer": "Download it from online banking if available."
+    },
+    {
+        "category": "Tax Certificates",
+        "question": "What information does a tax certificate contain?",
+        "answer": "It summarizes eligible interest, income, or tax-related information."
+    },
+    {
+        "category": "Tax Certificates",
+        "question": "When are tax certificates issued?",
+        "answer": "They are generally issued after the end of the tax year."
+    },
+    {
+        "category": "Tax Certificates",
+        "question": "Who should I contact about tax questions?",
+        "answer": "Consult a qualified tax advisor for personal tax advice."
+    },
+    {
+        "category": "Transfers",
+        "question": "Are transfer fees charged?",
+        "answer": "Fees depend on the transfer type."
+    },
+    {
+        "category": "Transfers",
+        "question": "Can I cancel a pending transfer?",
+        "answer": "Pending transfers may be cancelled before processing."
+    },
+    {
+        "category": "Transfers",
+        "question": "Can I save beneficiaries?",
+        "answer": "Yes, frequently used recipients can be saved."
+    },
+    {
+        "category": "Transfers",
+        "question": "Can I schedule recurring transfers?",
+        "answer": "Yes, recurring transfers are supported."
+    },
+    {
+        "category": "Transfers",
+        "question": "How do I make a domestic bank transfer?",
+        "answer": "Use online or mobile banking and enter the recipient's account details."
+    },
+    {
+        "category": "Transfers",
+        "question": "How do I make an international transfer?",
+        "answer": "Provide the recipient's IBAN or account number and SWIFT/BIC code."
+    },
+    {
+        "category": "Transfers",
+        "question": "How long do international transfers take?",
+        "answer": "Typically one to five business days."
+    },
+    {
+        "category": "Transfers",
+        "question": "How long does a domestic transfer take?",
+        "answer": "Usually within one business day."
+    },
+    {
+        "category": "Transfers",
+        "question": "Is there a daily transfer limit?",
+        "answer": "Yes, limits depend on your account."
+    },
+    {
+        "category": "Transfers",
+        "question": "Why was my transfer rejected?",
+        "answer": "Check recipient details, limits, and account balance."
+    }
+]

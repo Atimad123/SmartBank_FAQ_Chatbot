@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SmartBank FAQ Chatbot</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- ================= Sidebar ================= -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-header">
+
+            <div class="logo">
+                <i class="fas fa-university"></i>
+            </div>
+
+            <div class="sidebar-title">
+
+                <h2>SmartBank</h2>
+
+                <p>AI Banking Assistant</p>
+
+            </div>
+
+        </div>
+
+        <button class="new-chat"
+                onclick="resetChat()">
+
+            <i class="fas fa-plus"></i>
+
+            New Chat
+
+        </button>
+
+        <h3>QUICK TOPICS</h3>
+
+        <div class="topics">
+
+            <button class="topic"
+                    onclick="quickQuestion('How do I open a bank account?')">
+
+                <i class="fas fa-credit-card"></i>
+                Open a bank account
+
+            </button>
+
+            <button class="topic"
+                    onclick="quickQuestion('I lost my debit card')">
+
+                <i class="fas fa-card"></i>
+                Lost debit card
+
+            </button>
+
+            <button class="topic"
+                    onclick="quickQuestion('How do I reset my password?')">
+
+                <i class="fas fa-key"></i>
+                Reset password
+
+            </button>
+
+            <button class="topic"
+                    onclick="quickQuestion('How do I transfer money internationally?')">
+
+                <i class="fas fa-globe"></i>
+                International transfer
+
+            </button>
+
+            <button class="topic"
+                    onclick="quickQuestion('How can I apply for a personal loan?')">
+
+                <i class="fas fa-hand-holding-usd"></i>
+                Personal loan
+
+            </button>
+
+            <button class="topic"
+                    onclick="quickQuestion('How do I activate my credit card?')">
+
+                <i class="fas fa-id-card"></i>
+                Credit card
+
+            </button>
+
+        </div>
+
+        <div class="sidebar-footer">
+
+            <p>© 2026 SmartBank</p>
+
+        </div>
+
+    </aside>
+
+    <!-- ================= Main ================= -->
+
+    <main class="main">
+
+        <div class="chat-container">
+
+            <!-- Header -->
+
+            <header class="header">
+
+                <div>
+
+                    <h1>
+
+                        <i class="fas fa-university"></i>
+
+                        SmartBank
+
+                    </h1>
+
+                    <p>
+
+                        FAQ Chatbot — Ask anything about banking services.
+
+                    </p>
+
+                </div>
+
+                <div class="status">
+
+                    <span class="status-dot"></span>
+
+                    Online
+
+                </div>
+
+            </header>
+
+            <!-- Chat -->
+
+            <section id="chat-box"
+                     class="chat-box">
+
+                <!-- Messages will be inserted here -->
+
+            </section>
+
+            <!-- Input -->
+
+            <div class="chat-input">
+
+                <input
+
+                        id="user-input"
+
+                        type="text"
+
+                        placeholder="Type your banking question..."
+
+                        autocomplete="off">
+
+                <button id="send-btn">
+
+                    <i class="fas fa-paper-plane"></i>
+
+                    Send
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<!-- JavaScript -->
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+venv/
+.env
+
+.idea/
+.vscode/
+
+embeddings.npy
+
+*.log
+
+.DS_Store
