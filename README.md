@@ -128,15 +128,16 @@ Gemini AI
 
 ### Home
 
-![Home](screenshots/home.png)
+![Home](screenshots/src1.png)
 
 ### Chat
 
-![Chat](screenshots/chat.png)
+![Chat](screenshots/scr2.png)
 
-### Architecture
 
-![Architecture](screenshots/architecture.png)
+
+![Chat](screenshots/src3.png)
+![Chat](screenshots/src4.png)
 
 ---
 
