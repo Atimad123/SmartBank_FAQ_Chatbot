@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.env
+
+# VS Code / PyCharm
+.vscode/
+.idea/
+
+# Embeddings cache
+faq_embeddings.npy
+
+# Logs
+*.log
