@@ -57,7 +57,7 @@ SmartBank_FAQ_Chatbot/
 Clone the repository
 
 ```bash
-git clone https://github.com/your_username/SmartBank_FAQ_Chatbot.git
+git clone https://github.com/Atimad123/SmartBank_FAQ_Chatbot.git
 ```
 
 Go to project folder
